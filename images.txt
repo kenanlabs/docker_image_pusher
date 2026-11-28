@@ -4,9 +4,5 @@
 # xhofe/alist:latest
 # 支持指定架构
 # --platform=linux/arm64 xiaoyaliu/alist
-
-mcr.microsoft.com/devcontainers/go:1.21-bullseye
-mcr.microsoft.com/devcontainers/go:1.21-bookworm
-
-
+# 2026.11.28
 iwvw/api-monitor:latest
